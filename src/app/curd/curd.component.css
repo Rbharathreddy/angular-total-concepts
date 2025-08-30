@@ -1,0 +1,11 @@
+.user-card {
+  background: #f9f9f9;
+  border: 1px solid #ddd;
+  margin: 10px 0;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.orders {
+  margin-left: 20px;
+}
