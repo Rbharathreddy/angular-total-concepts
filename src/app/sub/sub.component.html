@@ -1,0 +1,16 @@
+
+<h3>Child Component - ToDo List</h3>
+<ul>
+  <li *ngFor="let task of taskList">{{ task }}</li>
+</ul>
+<div>
+  <button (click)="passDate()">send data to parent</button>
+</div>
+
+<!-- <p>
+  <p>{{ currentMess }}  
+  Enter Message:
+  <input type="text" #message />
+  <button (click)="sendMessage(message)">Send Message</button>
+</p> -->
+

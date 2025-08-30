@@ -1,0 +1,28 @@
+<div *ngIf="users && users.length > 0;">
+  <table class="table table-bordered mt-3">
+    <thead>
+      <tr class="bg-primary text-white">
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Address</th>
+        <th>Phone</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let user of users">
+        <td><a [routerLink]="['/user', user.id]">{{ user.id }}</a></td>
+        <td>{{ user.name }}</td>
+        <td>{{ user.email }}</td>
+        <td>{{ user.address?.street }}</td>
+        <td>{{ user.phone }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- <ng-template #nousers>
+  <p class="alert alert-danger">{{ errMessage }}</p>
+</ng-template> -->
+
+

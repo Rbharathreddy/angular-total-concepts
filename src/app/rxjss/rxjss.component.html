@@ -1,0 +1,28 @@
+
+<h2>Users from API</h2>
+<!-- ✅ Users Table -->
+<div class="container mt-4">
+  <h2 class="text-primary">Users Table View</h2>
+  <table class="table table-bordered mt-3">
+    <thead>
+      <tr class="bg-primary text-white">
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Address</th>
+        <th>Phone</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let user of users">
+        <td>{{ user.id }}</td>
+        <td>{{ user.name |uppercase }}</td>
+        <td>{{ user.email }}</td>
+        <td>{{ user.address?.street }}</td>
+        <td>{{ user.phone }}</td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+
